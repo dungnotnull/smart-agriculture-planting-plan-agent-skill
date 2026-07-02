@@ -1,0 +1,14 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# knowledge_updater runtime artifacts
+tools/.knowledge_updater_state.json
+tools/knowledge_updater.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+# Python dependencies for tools/knowledge_updater.py
+# Install with:  pip install -r tools/requirements.txt
+#
+# crawl4ai is optional - the tool degrades gracefully to a stdlib scraper
+# when crawl4ai is not installed, so the pipeline always runs.
+crawl4ai>=0.4.0
+# (no other third-party deps; ArXiv/Crossref use the stdlib urllib + json)
