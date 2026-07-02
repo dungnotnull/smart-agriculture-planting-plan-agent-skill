@@ -7,7 +7,6 @@
 
 **Skill name:** `smart-agriculture-planting-plan`
 **Cluster:** `science-industry` (Science, Engineering & Industry)
-**Idea:** #81
 **Status:** All development phases 0–5 complete — production-grade, opensource-ready.
 
 ---
